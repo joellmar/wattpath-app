@@ -7,7 +7,7 @@ Proyecto desarrollado para el módulo de Proyecto Intermodular del ciclo de Desa
 Wattimizer resuelve el problema de la opacidad energética en las pymes. A través de la monitorización IoT (enchufes inteligentes), la plataforma traduce el consumo eléctrico (kWh) en gasto económico real (€) aplicando las tarifas actuales (ej. 3.0TD), alertando de picos de potencia y consumos fantasma.
 
 ## 🛠️ Stack Tecnológico
-* **Frontend:** Angular 21.0.0 (TypeScript)
+* **Frontend:** Angular 21 (TypeScript)
 * **Backend:** Spring Boot 4.0.5 (Java)
 * **Base de Datos:** PostgreSQL + TimescaleDB (Series Temporales)
 * **IoT / Mensajería:** MQTT (Eclipse Mosquitto)
@@ -18,6 +18,15 @@ Wattimizer resuelve el problema de la opacidad energética en las pymes. A trav�
 * [x] Fase 3: Desarrollo Backend
 * [x] Fase 4: Desarrollo Frontend
 * [x] Fase 5: Despliegue (Deploy)
+
+## 📚 Documentación técnica DAW
+La memoria técnica y los anexos del proyecto están disponibles en:
+
+* [Memoria técnica del proyecto Wattimizer](docs/memoria/00-memoria-final-daw.md)
+* [Anexo A: Controladores REST de Spring Boot](docs/memoria/anexo-a-backend-rest.md)
+* [Anexo B: Frontend Angular, RxJS y NgRx Signals](docs/memoria/anexo-b-frontend-angular.md)
+* [Anexo C: Ingesta asíncrona de telemetría MQTT](docs/memoria/anexo-c-telemetria-mqtt.md)
+* [Anexo D: TimescaleDB, tablas y analítica](docs/memoria/anexo-d-timescaledb-analitica.md)
 
 ## 👨‍💻 Autor
 * **José Luis López Martos** - Desarrollador Full-Stack
