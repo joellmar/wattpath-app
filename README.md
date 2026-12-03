@@ -19,5 +19,15 @@ Wattimizer resuelve el problema de la opacidad energética en las pymes. A trav�
 * [x] Fase 4: Desarrollo Frontend
 * [x] Fase 5: Despliegue (Deploy)
 
+## 📚 Documentación técnica DAW
+
+La memoria técnica en español y sus anexos están en [`docs/memoria/`](docs/memoria/):
+
+* [`00-memoria-final-daw.md`](docs/memoria/00-memoria-final-daw.md) — memoria principal completa del proyecto.
+* [`anexo-a-backend-rest.md`](docs/memoria/anexo-a-backend-rest.md) — controladores REST, seguridad y DTOs.
+* [`anexo-b-frontend-angular.md`](docs/memoria/anexo-b-frontend-angular.md) — componentes Angular, servicios, RxJS y NgRx Signals.
+* [`anexo-c-telemetria-mqtt.md`](docs/memoria/anexo-c-telemetria-mqtt.md) — ingesta MQTT con Spring Integration y emisión STOMP.
+* [`anexo-d-timescaledb-analitica.md`](docs/memoria/anexo-d-timescaledb-analitica.md) — modelo TimescaleDB, hypertable y consultas analíticas.
+
 ## 👨‍💻 Autor
 * **José Luis López Martos** - Desarrollador Full-Stack
